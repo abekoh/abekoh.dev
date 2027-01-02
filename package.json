@@ -24,7 +24,7 @@
     "node": ">=18"
   },
   "dependencies": {
-    "hono": "^4.0.0"
+    "hono": "^5.0.0"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261026.1",
